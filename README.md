@@ -29,3 +29,6 @@ https://github.com/rahulsoni0361/uncertainty-propagation/raw/main/code/02_uncert
 1. Install requirements: `numpy`, `matplotlib` (+ ffmpeg on PATH).
 2. Run `python code/02_uncertainty_propagation.py`.
 3. Change `mu0` to 0.3 rad and re-run: small swings are locally linear and the EKF/UKF gap closes — the fastest way to see the regime boundary.
+
+---
+Built by **Rahul Soni** — [elexResearch](https://elexresearch.com/) · [Control & Estimation Case Study](https://elexresearch.com/extended-kalman-filter-ekf-inverted-pendulum/)
